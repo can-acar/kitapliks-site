@@ -34,7 +34,7 @@ Kamera yalnızca barkod okumak, kitaptaki baskı bilgisini okumak ve kapak foto�
 Kitaplığını bir arkadaşınla paylaştığında oluşturulan dosyayı kime göndereceğine sen karar verirsin. Ödünç kayıtların, notların, edinme tarihin ve şehrin paylaşılan dosyaya eklenmez.
 
 ## Geliştiriciye destek
-Uygulama içi destek (çay, kahve, kitap ısmarlama) ödemeleri tamamen Apple tarafından işlenir. Kart ya da ödeme bilgilerin geliştiriciye ulaşmaz.
+Uygulama içi destek (çay ya da kahve ısmarlama, kitap hediye etme) ödemeleri tamamen Apple tarafından işlenir. Kart ya da ödeme bilgilerin geliştiriciye ulaşmaz.
 
 ## Verilerini silmek
 Kitapları uygulamadan tek tek silebilirsin. Tüm verileri silmek için uygulamayı kaldırabilir ve iPhone Ayarları → Apple hesabın → iCloud → Depolamayı Yönet bölümünden Kitaplıks verilerini silebilirsin.
